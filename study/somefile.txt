@@ -1,0 +1,5 @@
+For inquiries, email info@example.com or support@sub.domain.co.kr.
+Team contacts: alice.smith+news@company.com; bob_lee@data.io; dev@company.com.
+Duplicates for demo: info@example.com, DEV@company.com
+Misc text without emails should be ignored.
+

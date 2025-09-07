@@ -1,0 +1,22 @@
+# Compose 파일 스펙 버전 지정: 3.9
+version: "3.9"
+
+# 서비스 정의 루트
+services:
+  # SSH 실습용 Ubuntu 컨테이너 서비스
+  ubuntu:
+    # 현재 디렉터리의 Dockerfile로 이미지 빌드
+    build: .
+    # 포트 매핑: 호스트 2222 -> 컨테이너 22(SSH)
+    ports:
+      - "2222:22"
+    # 컨테이너 시작 시 SSH 데몬 실행 및 종료 방지용 대기
+    command: sh -c "service ssh start && tail -f /dev/null"
+  # ubuntu1:
+  #   # 현재 디렉터리의 Dockerfile로 이미지 빌드
+  #   build: .
+  #   # 포트 매핑: 호스트 2222 -> 컨테이너 22(SSH)
+  #   ports:
+  #     - "2223:22"
+  #   # 컨테이너 시작 시 SSH 데몬 실행 및 종료 방지용 대기
+  #   command: sh -c "service ssh start && tail -f /dev/null"

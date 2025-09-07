@@ -1,0 +1,8 @@
+# header line with foo token
+alpha foo beta
+foo foo bar      
+# comment should be removed
+
+line without target
+final foo line
+

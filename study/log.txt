@@ -1,0 +1,6 @@
+INFO start service
+WARN cache low
+ERROR disk full
+INFO job done
+ERROR timeout
+
