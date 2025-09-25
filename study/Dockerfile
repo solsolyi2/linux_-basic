@@ -7,7 +7,11 @@ FROM ubuntu:24.10
 # - sudo: 일반 사용자에게 관리자 권한 부여 시 필요
 # - net-tools: ifconfig 등 네트워크 유틸리티 제공
 
-RUN apt-get update && apt-get install -y openssh-server sudo systemd systemd-sysv net-tools tcpdump ethtool plocate man-db vim traceroute fdisk dnsutils iputils-ping cron jq
+RUN apt-get update && apt-get install -y \
+  openssh-server sudo systemd systemd-sysv \
+  net-tools iproute2 \
+  tcpdump ethtool plocate man-db vim traceroute fdisk \
+  dnsutils iputils-ping cron jq
 # 사용자 생성/비밀번호 설정:
 # - useradd 옵션 설명
 #   - -rm: 홈 디렉터리 생성
